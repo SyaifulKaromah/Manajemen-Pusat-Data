@@ -53,15 +53,7 @@ Komponen utama:
 
 ## Topologi Sistem
 
-<img width="1680" height="1560" alt="topologi-dual-wan-vlan-almalinux" src="https://github.com/user-attachments/assets/d7f395d5-766f-49e4-a9ac-7629ffba0e8d" /><svg width="1680" height="1560" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <marker orient="auto" refY="5" refX="8" markerHeight="10" markerWidth="10" id="ab">
-   <path id="svg_1" fill="#2563eb" d="m0,0l10,5l-10,5l0,-10z"/>
-  </marker>
-  <marker orient="auto" refY="5" refX="8" markerHeight="10" markerWidth="10" id="ag">
-   <path id="svg_2" fill="#16a34a" d="m0,0l10,5l-10,5l0,-10z"/>
-  </marker>
- </defs>
+<img width="1680" height="1560" alt="topologi dual isp" src="https://github.com/user-attachments/assets/e257326d-19fe-4262-9089-d78b148ea45e" />
 
 **Catatan arsitektur:** managed switch tidak diperlukan apabila jumlah port Ethernet MikroTik mencukupi. Port MikroTik dapat dikonfigurasi langsung sebagai access port untuk masing-masing VLAN. Pada rancangan ini, port menuju Laptop 1 menjadi access VLAN 10 dan port menuju Laptop 2 menjadi access VLAN 20. MikroTik sekaligus menjadi gateway kedua VLAN dan pengatur lalu lintas antarjaringan.
 > **Catatan:** topologi ini menggunakan port access/untagged pada sisi laptop. Dengan demikian, MikroTik yang memberi identitas VLAN berdasarkan port fisik. Proxmox tidak perlu menambahkan VLAN tag pada NIC VM selama bridge Proxmox meneruskan frame untagged dari adapter Bridged VMware.
